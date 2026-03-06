@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Rangamma Gari Kitchen - Authentic Andhra Food</title>
+    <meta name="description" content="Local Andhra-style restaurant serving meals, biryani, and traditional food in Choutuppal, Nalgonda.">
+    <!-- Google Fonts: Outfit for Headings, Inter for Body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#">Sri Rangamma<br><span>Gari Kitchen</span></a>
+            </div>
+            <nav class="nav-links">
+                <ul id="menu-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#popular">Popular</a></li>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="#order" class="btn btn-primary order-btn">Order Now</a>
+                <div class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg" style="background-image: linear-gradient(rgba(10, 10, 10, 0.7), rgba(10, 10, 10, 0.7)), url('https://images.unsplash.com/photo-1589302168068-964664d93dc0?q=80&w=2000&auto=format&fit=crop');"></div>
+            <div class="container hero-content text-center">
+                <span class="badge fade-up">Welcome to Choutuppal</span>
+                <h1 class="hero-title fade-up delay-1">Authentic Andhra Taste<br><span class="highlight">Home Style Cooking</span></h1>
+                <p class="hero-subtitle fade-up delay-2">Experience the rich, spicy flavors of traditional Telangana and Andhra cuisines, prepared fresh daily with homemade spices.</p>
+                <div class="hero-buttons fade-up delay-3">
+                    <a href="#menu" class="btn btn-primary btn-large">View Menu</a>
+                    <a href="#order" class="btn btn-outline btn-large">Order Online <i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <a href="#popular"><i class="fas fa-chevron-down"></i></a>
+            </div>
+        </section>
+
+        <!-- Popular Dishes Section -->
+        <section id="popular" class="section bg-light">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <h2 class="section-title">Popular Dishes</h2>
+                    <p class="section-subtitle">Our most loved dishes by travelers and locals alike.</p>
+                </div>
+                
+                <div class="grid popular-grid">
+                    <!-- Item 1 -->
+                    <div class="food-card fade-up">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?q=80&w=800&auto=format&fit=crop" alt="Hyderabadi Chicken Dum Biryani">
+                            <span class="price-tag">₹250</span>
+                        </div>
+                        <div class="card-content">
+                            <h3>Chicken Dum Biryani</h3>
+                            <p>Aromatic basmati rice cooked with tender chicken and our secret blend of spices.</p>
+                            <button class="btn btn-secondary add-to-cart">Add to Order</button>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="food-card fade-up delay-1">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1621682855589-322197170138?q=80&w=800&auto=format&fit=crop" alt="Traditional Andhra Meals">
+                            <span class="price-tag">₹150</span>
+                            <div class="badge-tag">Best Seller</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Full Andhra Meals</h3>
+                            <p>Unlimited traditional thaali with rice, pappu, sambar, rasam, curries, and sweet.</p>
+                            <button class="btn btn-secondary add-to-cart">Add to Order</button>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="food-card fade-up delay-2">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1599487488094-175f3a0db0f3?q=80&w=800&auto=format&fit=crop" alt="Spicy Fish Fry">
+                            <span class="price-tag">₹200</span>
+                        </div>
+                        <div class="card-content">
+                            <h3>Godavari Fish Fry</h3>
+                            <p>Fresh catch marinated in spicy red chili paste and shallow fried to perfection.</p>
+                            <button class="btn btn-secondary add-to-cart">Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-images fade-in-left">
+                        <img class="img-main" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop" alt="Restaurant Interior">
+                        <div class="experience-badge">
+                            <span class="num">10+</span>
+                            <span class="text">Years of<br>Authentic Taste</span>
+                        </div>
+                    </div>
+                    <div class="about-content fade-in-right">
+                        <h2 class="section-title">The Story Behind The Spices</h2>
+                        <h3 class="highlight">Sri Rangamma Gari Kitchen</h3>
+                        <p>Located in the heart of Choutuppal, Nalgonda, establishing ourselves as a landmark for travelers and locals craving genuine, home-style cooked meals.</p>
+                        <p>Our philosophy is simple: use only fresh ingredients, grind our own masalas, and cook with the same love you would find in an authentic Andhra household.</p>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check-circle"></i> Hand-ground homemade spices</li>
+                            <li><i class="fas fa-check-circle"></i> Fresh, locally sourced ingredients</li>
+                            <li><i class="fas fa-check-circle"></i> Traditional wood-fire cooking methods</li>
+                        </ul>
+                        <a href="#menu" class="btn btn-primary mt-4">Explore Menu</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Full Menu Section -->
+        <section id="menu" class="section bg-light">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <h2 class="section-title">Our Complete Menu</h2>
+                    <p class="section-subtitle">From early morning tiffins to late dinner cravings.</p>
+                </div>
+
+                <div class="menu-filters fade-up">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="breakfast">Tiffins</button>
+                    <button class="filter-btn" data-filter="meals">Regular Meals</button>
+                    <button class="filter-btn" data-filter="biryani">Biryani</button>
+                    <button class="filter-btn" data-filter="specials">Specials</button>
+                </div>
+
+                <div class="menu-grid">
+                    <!-- Menu Category 1: Breakfast -->
+                    <div class="menu-category" data-category="breakfast">
+                        <h3 class="category-title">Tiffins (Breakfast)</h3>
+                        <div class="menu-list">
+                            <div class="menu-item fade-up">
+                                <div class="item-details">
+                                    <h4>Idli Sambar</h4>
+                                    <p>Soft fluffy idlis served with spicy sambar & chutney</p>
+                                </div>
+                                <div class="item-price">₹40</div>
+                            </div>
+                            <div class="menu-item fade-up">
+                                <div class="item-details">
+                                    <h4>Pesarattu Upma</h4>
+                                    <p>Crispy green gram dosa stuffed with upma</p>
+                                </div>
+                                <div class="item-price">₹60</div>
+                            </div>
+                            <div class="menu-item fade-up">
+                                <div class="item-details">
+                                    <h4>Masala Dosa</h4>
+                                    <p>Crispy crepe filled with potato masala</p>
+                                </div>
+                                <div class="item-price">₹50</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Category 2: Meals -->
+                    <div class="menu-category" data-category="meals">
+                        <h3 class="category-title">Proper Meals</h3>
+                        <div class="menu-list">
+                            <div class="menu-item fade-up">
+                                <div class="item-details">
+                                    <h4>Veg Thali (Unlimited)</h4>
+                                    <p>Rice, Dal, 2 Curries, Sambar, Rasam, Curd</p>
+                                </div>
+                                <div class="item-price">₹120</div>
+                            </div>
+                            <div class="menu-item fade-up">
+                                <div class="item-details">
+                                    <h4>Chicken Meals</h4>
+                                    <p>Veg meal served with spicy Andhra chicken curry</p>
+                                </div>
+                                <div class="item-price">₹200</div>
+                            </div>
+                            <div class="menu-item fade-up">
+                                <div class="item-details">
+                                    <h4>Mutton Meals</h4>
+                                    <p>Veg meal served with tender mutton curry</p>
+                                </div>
+                                <div class="item-price">₹300</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Category 3: Biryani -->
+                    <div class="menu-category" data-category="biryani">
+                        <h3 class="category-title">Biryani</h3>
+                        <div class="menu-list">
+                            <div class="menu-item fade-up">
+                                <div class="item-details">
+                                    <h4>Chicken Dum Biryani</h4>
+                                    <p>Classic Hyderabadi style</p>
+                                </div>
+                                <div class="item-price">₹250</div>
+                            </div>
+                            <div class="menu-item fade-up">
+                                <div class="item-details">
+                                    <h4>Mutton Dum Biryani</h4>
+                                    <p>Rich and flavorful slow-cooked mutton</p>
+                                </div>
+                                <div class="item-price">₹350</div>
+                            </div>
+                            <div class="menu-item fade-up">
+                                <div class="item-details">
+                                    <h4>Egg Biryani</h4>
+                                    <p>Spicy rice with boiled and pan-fried eggs</p>
+                                </div>
+                                <div class="item-price">₹180</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Category 4: Specials -->
+                    <div class="menu-category" data-category="specials">
+                        <h3 class="category-title">Signature Specials</h3>
+                        <div class="menu-list">
+                            <div class="menu-item fade-up">
+                                <div class="item-details">
+                                    <h4>Andhra Natukodi Curry <span class="badge-spicy">Spicy</span></h4>
+                                    <p>Country chicken in fiery red gravy</p>
+                                </div>
+                                <div class="item-price">₹280</div>
+                            </div>
+                            <div class="menu-item fade-up">
+                                <div class="item-details">
+                                    <h4>Apollo Fish / Fish Fry</h4>
+                                    <p>Spicy boneless fish or whole slice fry</p>
+                                </div>
+                                <div class="item-price">₹220</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Order Section -->
+        <section id="order" class="section cta-section text-center">
+            <div class="container container-sm fade-up">
+                <i class="fas fa-motorcycle fa-3x mb-3 highlight"></i>
+                <h2 class="section-title text-white">Craving Our Food?</h2>
+                <p class="text-white mb-4">Order online for pickup or delivery right to your car on the highway!</p>
+                <div class="payment-icons mb-4">
+                    <i class="fab fa-google-pay"></i>
+                    <i class="fas fa-wallet"></i>
+                    <i class="fas fa-money-bill-wave"></i>
+                    <span>UPI & COD Accepted</span>
+                </div>
+                <!-- Interactive WhatsApp button simulation -->
+                <button onclick="document.getElementById('toast').classList.add('show'); setTimeout(() => document.getElementById('toast').classList.remove('show'), 3000);" class="btn btn-primary btn-large whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i> Order via WhatsApp
+                </button>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <h2 class="section-title">Gallery</h2>
+                    <p class="section-subtitle">Catch a glimpse of our kitchen and ambiance.</p>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item fade-up"><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?q=80&w=600&auto=format&fit=crop" alt="Food Prep"></div>
+                    <div class="gallery-item fade-up delay-1"><img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?q=80&w=600&auto=format&fit=crop" alt="Restaurant Ambiance"></div>
+                    <div class="gallery-item fade-up delay-2"><img src="https://images.unsplash.com/photo-1626779848520-21396a92ec21?q=80&w=600&auto=format&fit=crop" alt="Spices"></div>
+                    <div class="gallery-item fade-up delay-1"><img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?q=80&w=600&auto=format&fit=crop" alt="Traditional Food"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section bg-light">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info fade-in-left">
+                        <h2 class="section-title">Visit Us</h2>
+                        <ul class="info-list">
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4>Address</h4>
+                                    <p>Sri Rangamma Gari Kitchen<br>Hyderabad - Vijayawada Highway,<br>Choutuppal, Nalgonda, Telangana 508252</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone-alt"></i>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p>+91 98765 43210</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <h4>Opening Hours</h4>
+                                    <p>Monday - Sunday<br>7:00 AM - 11:00 PM</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="contact-map fade-in-right">
+                        <!-- Simulated Google Maps iframe for display -->
+                        <div class="map-container">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121876.51670987391!2d78.7303023!3d17.2514304!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcba860baba2ebd%3A0x6bba3bc7a61a067a!2sChoutuppal%2C%20Telangana!5e0!3m2!1sen!2sin!4v1699999999999!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>Sri Rangamma<br><span>Gari Kitchen</span></h3>
+                <p>Serving authentic, spicy, and delicious Andhra & Telangana food to travelers and locals alike since 2013.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#order">Order Online</a></li>
+                    <li><a href="#about">About Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe for offers!</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+                    <input type="email" placeholder="Email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Sri Rangamma Gari Kitchen. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">Redirecting to WhatsApp...</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
